@@ -1,0 +1,16 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+.conteneur{
+    display: flex;
+    flex-wrap: wrap;
+    height: 100vh;
+}
+#boite{
+    width: 150px;
+    height: 150px;
+    background-color: plum;
+    margin: 5px;
+}
